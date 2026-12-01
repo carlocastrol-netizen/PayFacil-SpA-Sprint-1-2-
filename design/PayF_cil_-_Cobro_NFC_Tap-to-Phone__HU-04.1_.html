@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-error-container":"#93000a","tertiary-fixed":"#dbe1ff","surface-dim":"#d2d9f4","on-primary-fixed":"#001453","surface-container-low":"#f2f3ff","on-surface-variant":"#444653","tertiary-fixed-dim":"#b4c5ff","tertiary-container":"#0042b2","on-secondary-fixed":"#002114","surface":"#faf8ff","secondary-container":"#82f5c1","surface-container-lowest":"#ffffff","on-background":"#131b2e","surface-container":"#eaedff","on-primary":"#ffffff","secondary":"#006c4a","error":"#ba1a1a","primary-fixed":"#dde1ff","on-surface":"#131b2e","outline":"#757684","on-tertiary-fixed-variant":"#003ea8","surface-tint":"#3755c3","primary-fixed-dim":"#b8c4ff","outline-variant":"#c4c5d5","on-tertiary-fixed":"#00174b","primary":"#00288e","tertiary":"#002e81","surface-container-highest":"#dae2fd","surface-bright":"#faf8ff","on-secondary-container":"#00714e","on-primary-container":"#a8b8ff","surface-container-high":"#e2e7ff","on-secondary-fixed-variant":"#005137","secondary-fixed":"#85f8c4","on-error":"#ffffff","primary-container":"#1e40af","error-container":"#ffdad6","background":"#faf8ff","on-tertiary-container":"#a4b9ff","inverse-on-surface":"#eef0ff","inverse-surface":"#283044","surface-variant":"#dae2fd","on-primary-fixed-variant":"#173bab","secondary-fixed-dim":"#68dba9","on-tertiary":"#ffffff","on-secondary":"#ffffff","inverse-primary":"#b8c4ff"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-md":"1rem","space-sm":"0.5rem","gutter-md":"1.5rem","space-xl":"2.25rem","space-xs":"0.25rem","gutter-lg":"2rem",margin:"1rem",gutter:"1rem","space-lg":"1.5rem","margin-lg":"3rem","margin-md":"2rem"},fontFamily:{"body-sm":["Inter"],"label-lg":["Inter"],"body-lg":["Inter"],"currency-display":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Inter"],"body-md":["Inter"],"display-lg":["Plus Jakarta Sans"],"currency-display-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"]},fontSize:{"body-sm":["12px",{lineHeight:"16px",fontWeight:"400"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"currency-display":["36px",{lineHeight:"44px",letterSpacing:"-0.03em",fontWeight:"800"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"headline-lg":["28px",{lineHeight:"36px",letterSpacing:"-0.015em",fontWeight:"700"}],"headline-md":["22px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"700"}],"display-lg-mobile":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.03em",fontWeight:"500"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"display-lg":["40px",{lineHeight:"48px",letterSpacing:"-0.02em",fontWeight:"800"}],"currency-display-mobile":["28px",{lineHeight:"36px",letterSpacing:"-0.02em",fontWeight:"800"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col justify-between py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-space-lg"><div class="px-space-lg flex items-center gap-space-sm"><img alt="PayFácil SpA Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCpxpIezOPZt3oOD6u28O1DCpXR1q_nShY2X_CfceYi6w4PU3VSyx7wbMNmkZqa1Fmcg2_c4ppmbi5fu5AcguXPMFib8d6tnFnNZIdT-GPguLFVvCgsqe0fb0zy4_fmNunhLNb0TbP5MhtpSGEKGcaCkhf4L8aeb4OXieuMGFfsG8x0j9X2X8pleLuzI8_n_usBmC2MGbNnzhl4HuuHG-CXgGuO-QScoOJhrpAqmivC"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary font-bold leading-tight">PayFácil</span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Portal Empresas</span></div></div><div class="px-space-md"><div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-space-xs"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant">RUT Comercio</span><span class="h-2 w-2 rounded-full bg-secondary"></span></div><span class="font-label-md text-label-md text-on-surface font-semibold">76.432.198-K</span><span class="font-body-sm text-body-sm text-on-surface-variant truncate">Almacén Don Juan SpA</span></div></div><nav class="flex flex-col gap-1 px-space-md" data-active-classes="bg-primary text-on-primary font-semibold rounded-lg"><a class="flex items-center px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="panel-principal" href="#">Panel Principal</a><a aria-current="page" class="flex items-center px-space-md py-2.5 transition-colors bg-primary text-on-primary font-semibold rounded-lg" data-path="cobro-nfc" href="#">Cobro NFC (Sprint 2)</a><a class="flex items-center px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="resultado-pago" href="#">Resultado Pago</a><a class="flex items-center px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="comprobante-digital" href="#">Comprobante Digital</a><a class="flex items-center px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="liquidaciones-tef" href="#">Liquidaciones TEF</a><a class="flex items-center px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="datos-comercio" href="#">Datos Comercio</a></nav></div><div class="px-space-md flex flex-col gap-space-sm"><div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between"><div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-secondary font-medium">Lector NFC Listo</span></div><span class="font-label-sm text-label-sm text-on-surface-variant">v2.0.0</span></div><nav class="flex flex-col gap-1" data-active-classes="bg-error-container text-on-error-container font-semibold rounded-lg"><a class="flex items-center px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-error-container hover:text-on-error-container transition-colors" data-path="cierre-sesion" href="#">Cerrar Sesión</a></nav></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="h-16 w-full px-gutter-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold tracking-wide">Sprint 2 (Cobro NFC &amp; Comprobante)</span><div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm"><span class="h-2 w-2 rounded-full bg-secondary"></span>Sesión Activa: Don Juan Pérez</div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-1.5 bg-surface-container-low px-2 py-1 rounded-lg border-0"><span class="font-label-sm text-label-sm text-on-surface-variant hidden lg:inline">Vista Prototipo:</span><nav class="flex items-center gap-1" data-active-classes="bg-primary-container text-on-primary font-semibold"><a class="px-2 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="panel-principal" href="#">Panel Principal</a><a aria-current="page" class="px-2 py-1 rounded transition-colors bg-primary-container text-on-primary font-semibold" data-path="cobro-nfc" href="#">Cobro NFC</a><a class="px-2 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="resultado-pago" href="#">Resultado Pago</a><a class="px-2 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="comprobante-digital" href="#">Comprobante</a><a class="px-2 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="cierre-sesion" href="#">Cierre de Sesión</a></nav></div><div class="flex items-center gap-2 pl-space-sm"><div class="text-right hidden sm:block"><div class="font-label-sm text-label-sm text-on-surface font-semibold">Juan Pérez M.</div><div class="font-body-sm text-body-sm text-on-surface-variant">Administrador Comercio</div></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">contactless</span></div></div></div></div></header><main class="w-full pt-16 bg-surface"><div class="flex flex-col w-full">
+<div class="w-full px-gutter-lg py-space-md flex flex-col gap-space-lg max-w-[1400px] mx-auto">
+<!-- Top Context & Acceptance Criteria Ribbon (Sprint 2 Validation Status) -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-space-md shadow-sm">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex items-start gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-on-primary shrink-0 shadow-md">
+<span class="material-symbols-outlined text-2xl">contactless</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Historia de Usuario HU-04.1</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-secondary-container text-on-secondary-container font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mr-1.5 animate-pulse"></span>
+                Ambiente de Certificación Sandbox
+              </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container-lowest px-2 py-0.5 rounded">Sprint 2</span>
+</div>
+<h1 class="font-headline-sm text-headline-sm text-on-surface font-bold">Captura y Envío de Solicitud de Cobro NFC (Tap-to-Phone)</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Inicie transacciones sin contacto directamente sobre la antena NFC del dispositivo móvil del comercio. Emisión instantánea de boleta electrónica vinculada al SII.
+            </p>
+</div>
+</div>
+<!-- Quick Sprint Journey Links -->
+<div class="flex items-center gap-space-sm shrink-0 flex-wrap">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest px-3 py-1.5 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Monto &gt; $0</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-lowest px-3 py-1.5 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Antena ISO/IEC 14443</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-lowest px-3 py-1.5 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Webpay / Redcompra Sandbox</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Two-Column POS Architecture -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT / CENTRAL COLUMN: POS Terminal Display & Keypad (7 Cols) -->
+<section class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- POS Display Screen Card -->
+<div class="relative bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col gap-space-md overflow-hidden">
+<!-- Card Header & SII Selection -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-on-surface font-bold uppercase tracking-wider">Terminal Virtual POS #004</span>
+</div>
+<!-- SII Boleta Type Pills -->
+<div class="flex items-center bg-surface-container-low p-1 rounded-lg">
+<button class="px-3 py-1 rounded-md font-label-sm text-label-sm font-semibold transition-all bg-primary-container text-on-primary shadow-sm" id="pill-afecta" onclick="setDocType('afecta')" type="button">
+                Boleta Afecta IVA
+              </button>
+<button class="px-3 py-1 rounded-md font-label-sm text-label-sm font-medium transition-all text-on-surface-variant hover:text-on-surface" id="pill-exenta" onclick="setDocType('exenta')" type="button">
+                Boleta Exenta
+              </button>
+</div>
+</div>
+<!-- Primary Amount Display Box -->
+<div class="bg-surface-container-low rounded-xl p-space-lg flex flex-col justify-center items-center text-center relative overflow-hidden group">
+<div class="absolute top-2 right-3 font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">payments</span>
+<span>Moneda Nacional (CLP)</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest mt-1">Total a Cobrar</span>
+<div class="flex items-baseline justify-center gap-2 my-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary font-bold select-none">$</span>
+<span class="font-currency-display text-currency-display text-on-surface font-extrabold tracking-tight tabular-nums select-all" id="amount-display">0</span>
+<span class="font-label-lg text-label-lg text-on-surface-variant font-semibold">CLP</span>
+</div>
+<!-- Tax breakdown tooltip info -->
+<div class="flex items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm">
+<span id="sii-tax-note">IVA 19% Incluido ($ 0)</span>
+<span class="text-outline-variant">•</span>
+<span id="fee-note">Comisión PayFácil 1.49% + IVA</span>
+</div>
+</div>
+<!-- Transaction Note / Detail Input -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-medium flex items-center justify-between" for="sale-description">
+<span>Glosa o Detalle de Venta (Opcional - Requerido para Comprobante)</span>
+<span class="text-outline text-[11px]">Máx 40 car.</span>
+</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-lg">receipt_long</span>
+<input class="w-full bg-surface-container-low text-on-surface font-body-md text-body-md pl-10 pr-4 py-2.5 rounded-lg outline-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all placeholder:text-outline" id="sale-description" maxlength="40" placeholder="Ej. Abarrotes, panadería y bebidas..." type="text" value="Abarrotes y panadería"/>
+</div>
+</div>
+<!-- Quick Amount Buttons -->
+<div class="flex flex-col gap-1.5 pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Montos Frecuentes:</span>
+<div class="grid grid-cols-5 gap-2">
+<button class="py-2 px-1 rounded-lg bg-surface-container-high hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-sm text-label-sm font-semibold text-center transition-colors shadow-sm active:scale-95" onclick="setQuickAmount(1000)" type="button">
+                $1.000
+              </button>
+<button class="py-2 px-1 rounded-lg bg-surface-container-high hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-sm text-label-sm font-semibold text-center transition-colors shadow-sm active:scale-95" onclick="setQuickAmount(2000)" type="button">
+                $2.000
+              </button>
+<button class="py-2 px-1 rounded-lg bg-surface-container-high hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-sm text-label-sm font-semibold text-center transition-colors shadow-sm active:scale-95" onclick="setQuickAmount(5000)" type="button">
+                $5.000
+              </button>
+<button class="py-2 px-1 rounded-lg bg-surface-container-high hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-sm text-label-sm font-semibold text-center transition-colors shadow-sm active:scale-95" onclick="setQuickAmount(10000)" type="button">
+                $10.000
+              </button>
+<button class="py-2 px-1 rounded-lg bg-surface-container-high hover:bg-primary-fixed hover:text-on-primary-fixed text-on-surface font-label-sm text-label-sm font-semibold text-center transition-colors shadow-sm active:scale-95" onclick="setQuickAmount(20000)" type="button">
+                $20.000
+              </button>
+</div>
+</div>
+<!-- Virtual Numeric Keypad -->
+<div class="grid grid-cols-3 gap-2.5 pt-2">
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('1')" type="button">1</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('2')" type="button">2</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('3')" type="button">3</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('4')" type="button">4</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('5')" type="button">5</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('6')" type="button">6</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('7')" type="button">7</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('8')" type="button">8</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('9')" type="button">9</button>
+<button class="h-14 rounded-xl bg-error-container hover:bg-error/20 text-on-error-container font-headline-sm text-headline-sm font-bold transition-all flex items-center justify-center shadow-sm active:scale-95 select-none" onclick="clearKeypad()" title="Limpiar todo" type="button">
+              C
+            </button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-md text-headline-md font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('0')" type="button">0</button>
+<button class="h-14 rounded-xl bg-surface-container hover:bg-surface-container-high active:bg-primary-fixed-dim text-on-surface font-headline-sm text-headline-sm font-bold transition-all flex items-center justify-center shadow-sm select-none" onclick="pressKey('00')" type="button">00</button>
+</div>
+<!-- Bottom Row: Delete and Action Trigger -->
+<div class="flex items-center gap-space-sm pt-2">
+<button class="h-14 w-20 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all flex items-center justify-center shadow-sm shrink-0 active:scale-95" onclick="backspaceKey()" title="Borrar último dígito" type="button">
+<span class="material-symbols-outlined text-2xl">backspace</span>
+</button>
+<button class="h-14 flex-1 rounded-xl bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg font-bold transition-all flex items-center justify-center gap-2 shadow-md hover:shadow-lg active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed" id="btn-submit-nfc" onclick="initiateNfcPayment()" type="button">
+<span class="material-symbols-outlined text-2xl">contactless</span>
+<span>Preparar Cobro NFC e Iniciar Lectura (Tap-to-Phone)</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+<p class="hidden text-error font-label-sm text-label-sm text-center" id="amount-validation-alert">
+            El monto a cobrar debe ser mayor a $0 CLP según criterios de aceptación del Sprint.
+          </p>
+</div>
+</section>
+<!-- RIGHT COLUMN: Hardware Status, Interactive NFC Reader Target & Simulators (5 Cols) -->
+<section class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- NFC Sensor Real-Time Status Card -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Antena NFC del Terminal</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed font-semibold">
+              Activo &amp; Calibrado
+            </span>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-1">
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Frecuencia RFID</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">13.56 MHz</span>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Protocolo EMV</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">ISO/IEC 14443-A/B</span>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pasarela Sandbox</span>
+<span class="font-label-md text-label-md text-secondary font-bold truncate">Webpay / Redcompra</span>
+</div>
+<div class="bg-surface-container-low p-2.5 rounded-lg flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Latencia de Red</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">180 ms (Óptimo)</span>
+</div>
+</div>
+</div>
+<!-- Interactive NFC Tap Visual Card (Physical Simulation Canvas) -->
+<div class="relative bg-gradient-to-b from-primary-container to-primary text-on-primary rounded-xl p-space-lg shadow-md overflow-hidden flex flex-col items-center justify-center text-center min-h-[300px]" id="tap-instruction-card">
+<!-- Decorative Ripple Circles -->
+<div class="absolute w-64 h-64 rounded-full bg-white/5 animate-ping pointer-events-none"></div>
+<div class="absolute w-44 h-44 rounded-full bg-white/10 pointer-events-none"></div>
+<!-- Phone back & contactless card motion graphic -->
+<div class="relative z-10 w-28 h-28 rounded-2xl bg-surface-container-lowest/15 backdrop-blur-md flex items-center justify-center shadow-inner mb-space-md">
+<span class="material-symbols-outlined text-white text-5xl transition-transform duration-300" id="nfc-icon">contactless</span>
+</div>
+<h2 class="relative z-10 font-headline-sm text-headline-sm text-on-primary font-bold">Zona de Contacto Tap-to-Phone</h2>
+<p class="relative z-10 font-body-sm text-body-sm text-on-primary-container max-w-xs mt-1" id="nfc-state-desc">
+            Indique al cliente que acerque su tarjeta Redcompra, Visa, Mastercard o smartphone con Google Wallet / Apple Pay al reverso de este equipo.
+          </p>
+<!-- Readout State Badge -->
+<div class="relative z-10 mt-space-md inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/20 backdrop-blur-sm text-on-primary font-label-sm text-label-sm" id="status-pill">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
+<span id="status-pill-text">Listo para recibir solicitud</span>
+</div>
+<!-- Accepted Brands Icons Footer -->
+<div class="relative z-10 flex items-center justify-center gap-4 mt-space-md opacity-85">
+<span class="font-label-sm text-label-sm tracking-wider uppercase font-bold text-white/80">Redcompra</span>
+<span class="text-white/40">•</span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase font-bold text-white/80">Visa</span>
+<span class="text-white/40">•</span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase font-bold text-white/80">Mastercard</span>
+</div>
+</div>
+<!-- Academic Sprint QA / Evaluation Simulators -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface font-bold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-base">science</span>
+              Simuladores de Prueba Docente (Sprint 2)
+            </span>
+<span class="font-label-sm text-label-sm text-outline">Sandbox v2.4</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Pruebe el flujo de excepciones y éxitos para validar criterios de aceptación de la HU-04.1 sin necesidad de una tarjeta física:
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-1">
+<button class="py-2.5 px-3 rounded-lg bg-secondary-fixed hover:bg-secondary-fixed-dim text-on-secondary-fixed font-label-sm text-label-sm font-bold flex items-center justify-center gap-1.5 transition-colors shadow-sm" onclick="simulateCardTapSuccess()" type="button">
+<span class="material-symbols-outlined text-base">credit_card</span>
+<span>Simular Tarjeta Acercada (Éxito)</span>
+</button>
+<button class="py-2.5 px-3 rounded-lg bg-error-container hover:bg-error/30 text-on-error-container font-label-sm text-label-sm font-bold flex items-center justify-center gap-1.5 transition-colors shadow-sm" onclick="simulateCardTapError()" type="button">
+<span class="material-symbols-outlined text-base">sensors_off</span>
+<span>Simular Timeout / Error NFC</span>
+</button>
+</div>
+</div>
+<!-- Security & PCI-DSS Compliance Info Card (RNF-02) -->
+<div class="bg-surface-container-high rounded-xl p-space-md flex items-start gap-space-md">
+<span class="material-symbols-outlined text-primary text-2xl shrink-0 mt-0.5">lock_person</span>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface font-bold">Seguridad Criptográfica RNF-02</span>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-1.5 py-0.2 rounded font-semibold">PCI-CPOC</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              PayFácil SpA nunca almacena el PIN criptográfico ni el PAN completo en el dispositivo. La transacción se procesa tokenizada directamente hacia la red adquirente.
+            </p>
+</div>
+</div>
+</section>
+</div>
+<!-- Micro-Merchant Store Details Footer Strip -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col md:flex-row items-center justify-between gap-space-md mt-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-bold text-base shrink-0">
+          DJ
+        </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-on-surface font-bold">Almacén Don Juan SpA</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-container px-2 py-0.5 rounded-full font-semibold">Boleta Electrónica Activa</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">RUT: 76.432.198-K • Sucursal Matriz: Av. San Pablo 4521, Quinta Normal, RM</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high font-label-sm text-label-sm text-on-surface font-semibold transition-colors flex items-center gap-1.5" onclick="alert('Abriendo configuración de antena y canal transaccional')" type="button">
+<span class="material-symbols-outlined text-sm">settings_remote</span>
+<span>Calibrar Antena</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high font-label-sm text-label-sm text-on-surface font-semibold transition-colors flex items-center gap-1.5" onclick="window.location.hash='#historial'" type="button">
+<span class="material-symbols-outlined text-sm">history</span>
+<span>Últimos Cobros</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Interactive JavaScript Handling Keypad & Simulation -->
+<script>
+    let currentRawAmount = 12500;
+    let isExenta = false;
+    let isReadingNfc = false;
+
+    function formatChileanPesos(num) {
+      return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+    }
+
+    function updateDisplay() {
+      const displayElem = document.getElementById('amount-display');
+      const taxNoteElem = document.getElementById('sii-tax-note');
+      const submitBtn = document.getElementById('btn-submit-nfc');
+      const alertElem = document.getElementById('amount-validation-alert');
+
+      displayElem.textContent = formatChileanPesos(currentRawAmount);
+
+      if (isExenta) {
+        taxNoteElem.textContent = 'Venta Exenta de IVA';
+      } else {
+        const netValue = Math.round(currentRawAmount / 1.19);
+        const ivaValue = currentRawAmount - netValue;
+        taxNoteElem.textContent = `IVA 19% Incluido ($ ${formatChileanPesos(ivaValue)})`;
+      }
+
+      if (currentRawAmount > 0) {
+        alertElem.classList.add('hidden');
+        submitBtn.removeAttribute('disabled');
+      } else {
+        submitBtn.setAttribute('disabled', 'true');
+      }
+    }
+
+    function pressKey(val) {
+      if (isReadingNfc) return;
+      let str = currentRawAmount.toString();
+      if (str === '0') {
+        if (val === '00' || val === '0') return;
+        str = val;
+      } else {
+        if (str.length >= 8) return; // Prevent excessive bounds
+        str += val;
+      }
+      currentRawAmount = parseInt(str, 10) || 0;
+      updateDisplay();
+    }
+
+    function backspaceKey() {
+      if (isReadingNfc) return;
+      let str = currentRawAmount.toString();
+      if (str.length <= 1) {
+        currentRawAmount = 0;
+      } else {
+        str = str.slice(0, -1);
+        currentRawAmount = parseInt(str, 10) || 0;
+      }
+      updateDisplay();
+    }
+
+    function clearKeypad() {
+      if (isReadingNfc) return;
+      currentRawAmount = 0;
+      updateDisplay();
+    }
+
+    function setQuickAmount(amt) {
+      if (isReadingNfc) return;
+      currentRawAmount = amt;
+      updateDisplay();
+    }
+
+    function setDocType(type) {
+      const pillAfecta = document.getElementById('pill-afecta');
+      const pillExenta = document.getElementById('pill-exenta');
+
+      if (type === 'afecta') {
+        isExenta = false;
+        pillAfecta.className = 'px-3 py-1 rounded-md font-label-sm text-label-sm font-semibold transition-all bg-primary-container text-on-primary shadow-sm';
+        pillExenta.className = 'px-3 py-1 rounded-md font-label-sm text-label-sm font-medium transition-all text-on-surface-variant hover:text-on-surface';
+      } else {
+        isExenta = true;
+        pillExenta.className = 'px-3 py-1 rounded-md font-label-sm text-label-sm font-semibold transition-all bg-primary-container text-on-primary shadow-sm';
+        pillAfecta.className = 'px-3 py-1 rounded-md font-label-sm text-label-sm font-medium transition-all text-on-surface-variant hover:text-on-surface';
+      }
+      updateDisplay();
+    }
+
+    function initiateNfcPayment() {
+      if (currentRawAmount <= 0) {
+        document.getElementById('amount-validation-alert').classList.remove('hidden');
+        return;
+      }
+
+      isReadingNfc = true;
+      const statusPill = document.getElementById('status-pill');
+      const statusText = document.getElementById('status-pill-text');
+      const nfcDesc = document.getElementById('nfc-state-desc');
+      const nfcIcon = document.getElementById('nfc-icon');
+      const submitBtn = document.getElementById('btn-submit-nfc');
+
+      submitBtn.classList.add('opacity-75');
+      submitBtn.innerHTML = `
+        <span class="material-symbols-outlined text-2xl animate-spin">refresh</span>
+        <span>Esperando Tarjeta en Antena ($ ${formatChileanPesos(currentRawAmount)})...</span>
+      `;
+
+      nfcDesc.innerHTML = `<b class="text-white">¡ACERQUE LA TARJETA AHORA!</b><br>Manténgala junto a la cámara trasera por 2 segundos.`;
+      statusText.textContent = `Escaneando chip EMV ($ ${formatChileanPesos(currentRawAmount)} CLP)`;
+      statusPill.className = 'relative z-10 mt-space-md inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold shadow-lg animate-pulse';
+      nfcIcon.classList.add('scale-125');
+    }
+
+    function simulateCardTapSuccess() {
+      if (currentRawAmount <= 0) {
+        currentRawAmount = 12500;
+        updateDisplay();
+      }
+      initiateNfcPayment();
+
+      const statusText = document.getElementById('status-pill-text');
+      statusText.textContent = "Tarjeta detectada: Redcompra Visa Débito **** 4912";
+
+      setTimeout(() => {
+        alert("Pago Aprobado con Éxito (Transbank Sandbox Aut #483921). Redirigiendo a HU-04.2 (Resultado Pago)...");
+        // Mock navigation to HU-04.2 result screen
+        const navTarget = document.querySelector('nav a[data-path="resultado-pago"]');
+        if (navTarget) navTarget.click();
+      }, 1400);
+    }
+
+    function simulateCardTapError() {
+      if (currentRawAmount <= 0) {
+        currentRawAmount = 5000;
+        updateDisplay();
+      }
+      initiateNfcPayment();
+
+      setTimeout(() => {
+        const statusPill = document.getElementById('status-pill');
+        const statusText = document.getElementById('status-pill-text');
+        const nfcDesc = document.getElementById('nfc-state-desc');
+        const submitBtn = document.getElementById('btn-submit-nfc');
+
+        statusPill.className = 'relative z-10 mt-space-md inline-flex items-center gap-2 px-3 py-1 rounded-full bg-error text-on-error font-label-sm text-label-sm font-semibold';
+        statusText.textContent = 'Error: Tarjeta retirada muy rápido (Timeout)';
+        nfcDesc.textContent = 'No se completó la lectura. Por favor, vuelva a presionar "Preparar Cobro" e intente de nuevo.';
+        
+        submitBtn.classList.remove('opacity-75');
+        submitBtn.innerHTML = `
+          <span class="material-symbols-outlined text-2xl">restart_alt</span>
+          <span>Reintentar Cobro NFC Tap-to-Phone</span>
+        `;
+        isReadingNfc = false;
+      }, 1500);
+    }
+
+    // Initialize display with default mock amount
+    updateDisplay();
+  </script>
+</div></main></div></body></html>

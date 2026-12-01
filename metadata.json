@@ -1,0 +1,6 @@
+{
+  "name": "PayFácil SpA",
+  "description": "Plataforma transaccional para pymes chilenas con cobros NFC Tap-to-Phone, validación SII y emisión automática de Boleta Electrónica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
